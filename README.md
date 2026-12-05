@@ -1,35 +1,74 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I+am+Hastur+;Beginner+Network+Engineer+and+SysAdmin;Hardware+Rework+and+Micro-Soldering+Trainee;Documenting+My+Slow+Character+Development" alt="Typing SVG" /></a>
+<h2 data-importer="text" align="left">Hastur</h2>
 
+###
 
-### 👨‍💻 Tentang Saya
-Cuma mahasiswa Teknik Informatika biasa yang sedang belajar dari nol di dunia **Jaringan Komputer**, **Linux SysAdmin**, **PLC/SCADA**, **ICS/OT Security** dan **Teknisi Hardware HP**. 
-
-Repositori ini aku jadikan **"catatan kekalahan" sekaligus log belajar pribadi** mulai dari paket data yang gagal *ping*, konfigurasi yang *error*, sampai eksperimen servis HP—supaya setiap kesalahan terdokumentasi dan tidak hilang begitu saja.
-
-> *"If you fail at becoming a successful person, that means you succeeded at being a failure. like me :)"*
-
----
-
-### 🛠️ Fokus Belajar Saat Ini
-
-
-* **Computer Networking (Beginner):** Cisco Packet Tracer, MikroTik RouterOS dasar, Subnetting, VLAN, & dasar-dasar otomasi jaringan dengan Python
-* **Hardware Rework & Repair (Trainee):** Soldering & Hot Air Rework (port *charger*, komponen pasif SMD, jumpering, BGA IC reballing dasar), serta sedang mendalami penggunaan multimeter & analisa jalur kerusakan
-* **System & Others:** Linux SysAdmin, C dan Rust, eksplorasi PLC/SCADA dan keamanan sistem kontrol industri (ICS/OT)
-
----
-
-### 📂 Catatan & Lab Journal
-* 🌐 **`networking-labs-journey`** — Catatan langkah demi langkah belajar jaringan dari nol *(Segera hadir)*
-* 🔧 **`hardware-repair-notes`** — Log latihan servis HP, *soldering*, dan belajar diagnosa *(Segera hadir)*
-
----
-
-### 🐍 Python & Packet Routing Activity
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-    <img alt="github-snake" src="https://githubusercontent.com" />
-  </picture>
+<div data-importer="image" align="left">
+  <img data-importer="image" height="200" src="https://i.imgflip.com/65efzo.gif"  />
 </div>
+
+###
+
+<h3 data-importer="text" align="left">About Me</h3>
+
+###
+
+<p data-importer="text" align="left">Just an ordinary Informatics Engineering student learning computer networks and Linux SysAdmin from scratch. Also getting into PLC, SCADA, and ICS/OT Security using this profile as a personal logbook so I don't forget what I just learned.</p>
+
+###
+
+<h3 data-importer="text" align="left">Network Engineering & Linux SysAdmin</h3>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="30" alt="ansible logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
+</div>
+
+###
+
+<h3 data-importer="text" align="left">Low-Level, Industrial (ICS/OT) & Hardware</h3>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo"  />
+</div>
+
+###
+
+<h3 data-importer="text" align="left">Social Media</h3>
+
+###
+
+<div data-importer="socials" align="left">
+  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  />
+</div>
+
+###
+
+<h3 data-importer="text" align="left">Activity Log</h3>
+
+###
+
+<br clear="both">
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/hastur-as/hastur-as/snake-output/snake.svg" alt="Snake animation" />
+
+###
