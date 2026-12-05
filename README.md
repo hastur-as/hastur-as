@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Hi, I'm Hasan (hastur-as) 👋</h1>
-  <img src="https://vercel.app" alt="Networking & Hardware Rework Trainee" />
+  <img src="https://demolab.com+[Your+Name]+%F0%9F%91%8B;Full-Stack+Developer;Open+Source+Enthusiast" alt="Typing SVG" />
 </div>
+
 
 ### 👨‍💻 Tentang Saya
 Cuma mahasiswa Teknik Informatika biasa yang sedang merintis jalan dari nol di dunia **Jaringan Komputer**, **Linux SysAdmin**, dan **Teknisi Hardware HP**. Masih tahap *noob* di urusan *routing*, diagnosa kerusakan, dan baca multimeter—tapi lumayan terlatih urusan tangan: copot-pasang resistor/kapasitor kecil, *jumpering*, ganti port *charger*, dan cetak IC (bahkan tanpa mikroskop + mata minus 5 tanpa kacamata).
