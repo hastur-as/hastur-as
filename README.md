@@ -1,24 +1,32 @@
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <h1>Hi, I'm Hasan (hastur-as) 👋</h1>
+  <img src="https://vercel.app" alt="Networking & Hardware Rework Trainee" />
 </div>
 
 ### 👨‍💻 Tentang Saya
-Cuma mahasiswa Teknik Informatika biasa yang sedang belajar dari 0 di dunia **Jaringan Komputer**, **Linux Sysadmin**, dan **Teknisi Hardware HP**. Masih tahap *noob* di urusan *routing*, diagnosa kerusakan, dan baca multimeter tapi lumayan terlatih urusan tangan: copot-pasang resistor/kapasitor kecil, *jumpering*, ganti port *charger*, dan cetak IC (bahkan tanpa mikroskop + mata minus 5 tanpa kacamata).
+Cuma mahasiswa Teknik Informatika biasa yang sedang merintis jalan dari nol di dunia **Jaringan Komputer**, **Linux SysAdmin**, dan **Teknisi Hardware HP**. Masih tahap *noob* di urusan *routing*, diagnosa kerusakan, dan baca multimeter—tapi lumayan terlatih urusan tangan: copot-pasang resistor/kapasitor kecil, *jumpering*, ganti port *charger*, dan cetak IC (bahkan tanpa mikroskop + mata minus 5 tanpa kacamata).
 
-Repositori ini saya jadikan **"catatan kekalahan" sekaligus log belajar pribadi** mulai dari paket data yang gagal *ping*, konfigurasi yang *error*, sampai eksperimen servis HP supaya setiap kesalahan terdokumentasi dan tidak hilang begitu saja.
+Repositori ini saya jadikan **"catatan kekalahan" sekaligus log belajar pribadi**—mulai dari paket data yang gagal *ping*, konfigurasi yang *error*, sampai eksperimen servis HP—supaya setiap kesalahan terdokumentasi dan tidak hilang begitu saja.
 
-> *"if you fail at becoming a successful person, that means you succeeded at being a failure. like me :)"*
+> *"If you fail at becoming a successful person, that means you succeeded at being a failure."*
 
 ---
 
 ### 🛠️ Fokus Belajar Saat Ini
-<div align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</div>
+<p align="left">
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="Cisco" />
+  <img src="https://shields.io" alt="MikroTik" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="Bash" />
+  <img src="https://shields.io" alt="C" />
+  <img src="https://shields.io" alt="Rust" />
+  <img src="https://shields.io" alt="Git" />
+</p>
 
 * **Computer Networking (Beginner):** Cisco Packet Tracer, MikroTik RouterOS dasar, Subnetting, VLAN, & dasar-dasar otomasi jaringan dengan Python
 * **Hardware Rework & Repair (Trainee):** Soldering & Hot Air Rework (port *charger*, komponen pasif SMD, jumpering, BGA IC reballing dasar), serta sedang mendalami penggunaan multimeter & analisa jalur kerusakan
-* **System & Others:** Linux Sysadmin, C and Rust, & eksplorasi keamanan sistem kontrol industri (ICS/OT)
+* **System & Others:** Linux SysAdmin, C dan Rust, & eksplorasi keamanan sistem kontrol industri (ICS/OT)
 
 ---
 
