@@ -65,10 +65,4 @@
 
 <h3 data-importer="text" align="left">Activity Log</h3>
 
-###
-
-<br clear="both">
-
 <img data-importer="snake" src="https://raw.githubusercontent.com/hastur-as/hastur-as/snake-output/snake.svg" alt="Snake animation" />
-
-###
