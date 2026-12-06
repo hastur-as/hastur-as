@@ -3,7 +3,7 @@
 ###
 
 <div data-importer="image" align="left">
-  <img data-importer="image" src="img/ciscodatacenter.gif"  />
+  <img data-importer="image" width ="100%"src="img/ciscodatacenter.gif"  />
 </div>
 
 ###
