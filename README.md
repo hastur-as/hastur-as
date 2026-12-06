@@ -22,15 +22,10 @@
 
 <div data-importer="techs" align="left">
   <img src="https://img.shields.io/badge/-Python-blue?style=for-the-badge" alt="python">
-  <img width="12" />
   <img src="https://img.shields.io/badge/-bash-success?style=for-the-badge" alt="bash">
-  <img width="12" />
   <img src="https://img.shields.io/badge/-ansible-lightgrey?style=for-the-badge" alt="ansible">
-  <img width="12" />
   <img src="https://img.shields.io/badge/-linux-lightgrey?style=for-the-badge" alt="linux">
-  <img width="12" />
   <img src="https://img.shields.io/badge/-git-red?style=for-the-badge" alt="git">
-  <img width="12" />
   <img src="https://img.shields.io/badge/-github-lightgrey?style=for-the-badge" alt="">
 </div>
 
