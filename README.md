@@ -26,7 +26,8 @@
   <img src="https://img.shields.io/badge/-ansible-lightgrey?style=for-the-badge" alt="ansible">
   <img src="https://img.shields.io/badge/-linux-lightgrey?style=for-the-badge" alt="linux">
   <img src="https://img.shields.io/badge/-git-red?style=for-the-badge" alt="git">
-  <img src="https://img.shields.io/badge/-github-lightgrey?style=for-the-badge" alt="">
+  <img src="https://img.shields.io/badge/-github-lightgrey?style=for-the-badge" alt="github">
+  <img src="https://img.shields.io/badge/-Mikrotik-inactive?style=for-the-badge&logo=mikrotik" alt="mikrotik">
 </div>
 
 ###
