@@ -3,7 +3,7 @@
 ###
 
 <div data-importer="image" align="left">
-  <img data-importer="image" height="200" src="https://i.imgflip.com/65efzo.gif"  />
+  <img data-importer="image" src=C:\Users\Hastur\Desktop\hastur-as\img\ciscodatacenter.gif  />
 </div>
 
 ###
