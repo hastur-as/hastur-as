@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hastur</h2>
+<h2 data-importer="text" align="left"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&pause=1000&width=435&lines=Hi%2C+I+am+Hastur+;I+want+to+be+Network+Engineer+and+Linux+Sysadmin;I'm+also+exploring+the+field+of+ICS%2FOT+security." alt="Typing SVG" /></a></h2>
 
 ###
 
@@ -25,6 +25,7 @@
   <img alt="Static Badge" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white&logoSize=auto" alt="bash">
   <img alt="Static Badge" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white&logoSize=auto" alt="ansible">
   <img alt="Static Badge" src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white&logoSize=auto" alt="linux">
+  <br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&logoSize=auto" alt="git">
   <img alt="Static Badge" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white&logoSize=auto" alt="github">
   <img alt="Static Badge" src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white&logoSize=auto" alt="mikrotik">
