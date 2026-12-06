@@ -21,13 +21,14 @@
 ###
 
 <div data-importer="techs" align="left">
-  <img src="https://img.shields.io/badge/-Python-blue?style=for-the-badge" alt="python">
-  <img src="https://img.shields.io/badge/-bash-success?style=for-the-badge" alt="bash">
-  <img src="https://img.shields.io/badge/-ansible-lightgrey?style=for-the-badge" alt="ansible">
-  <img src="https://img.shields.io/badge/-linux-lightgrey?style=for-the-badge" alt="linux">
-  <img src="https://img.shields.io/badge/-git-red?style=for-the-badge" alt="git">
-  <img src="https://img.shields.io/badge/-github-lightgrey?style=for-the-badge" alt="github">
-  <img src="https://img.shields.io/badge/-Mikrotik-inactive?style=for-the-badge&logo=mikrotik" alt="mikrotik">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&logoSize=auto" alt=""python>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white&logoSize=auto" alt="bash">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white&logoSize=auto" alt="ansible">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white&logoSize=auto" alt="linux">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&logoSize=auto" alt="git">
+  <img alt="Static Badge" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white&logoSize=auto" alt="github">
+  <img alt="Static Badge" src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white&logoSize=auto" alt="mikrotik">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&logoSize=auto" alt="cisco">
 </div>
 
 ###
