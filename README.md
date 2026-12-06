@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&pause=1000&width=435&lines=Hi%2C+I+am+Hastur+;I+want+to+be+Network+Engineer+and+Linux+Sysadmin;I'm+also+exploring+the+field+of+ICS%2FOT+security." alt="Typing SVG" /></a></h2>
+<h2 data-importer="text" align="left"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&width=900&lines=Hi%2C+I+am+Hastur+;I+want+to+be+Network+Engineer+and+Linux+Sysadmin;I'm+also+exploring+the+field+of+ICS%2FOT+security." alt="Typing SVG" /></a></h2>
 
 ###
 
